@@ -1212,7 +1212,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 84,
+  "fails": 85,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1225,7 +1225,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 84,
+  "fails": 85,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1430,6 +1430,8 @@
  },
  "dallasfed_data_surveys": {
   "seen": [
+   "https://www.dallasfed.org/research/surveys/tmos/2026/2611",
+   "https://www.dallasfed.org/research/surveys/tbos/2026/2611q",
    "https://www.dallasfed.org/research/pce|Fri, 27 Nov 2026 08:44:00 CST",
    "https://www.dallasfed.org/research/surveys/bcs/2026/bcs2607",
    "https://www.dallasfed.org/research/pce|Thu, 29 Oct 2026 12:24:00 CST",
@@ -1674,6 +1676,7 @@
  },
  "fedboard_data_h10": {
   "seen": [
+   "text:Last Update: November 30, 2026",
    "text:Last Update: November 23, 2026",
    "text:Last Update: November 16, 2026",
    "text:Last Update: November 09, 2026",
@@ -1715,6 +1718,7 @@
  },
  "fedboard_data_z1": {
   "seen": [
+   "text:Last Update: November 30, 2026",
    "text:Last Update: September 11, 2026"
   ],
   "fails": 0
@@ -2080,6 +2084,7 @@
  },
  "kansascityfed_data_rstar": {
   "seen": [
+   "sha256:0dff6e1846b9e86f9417",
    "sha256:39f14bbbd193a5c541b9",
    "sha256:0051346721dca087d112"
   ],
@@ -2087,6 +2092,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
    "https://www.bis.org/publications/various-technical-amendments",
    "https://www.bis.org/publications/risk-weight-inter-american-investment-corporation",
    "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector",
