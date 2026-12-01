@@ -1212,11 +1212,12 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 85,
+  "fails": 86,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
   "seen": [
+   "sha256:c6f9f4c906835dcf15b0",
    "sha256:b1e5d358160d1d5cb014"
   ],
   "fails": 0
@@ -1225,7 +1226,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 85,
+  "fails": 86,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
