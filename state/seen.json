@@ -272,6 +272,7 @@
  },
  "fed_philadelphia_research": {
   "seen": [
+   "{5327E245-D733-4E62-9A85-43180E124EDA}",
    "{580DE26D-E6E7-4D41-A447-F8481BF9B89D}",
    "{BC68B320-2D65-41B6-96FD-34258ACD265E}",
    "{1A51D35B-7D76-42D0-A14D-831A93995139}",
@@ -826,6 +827,7 @@
  },
  "atlantafed_data_gdpnow": {
   "seen": [
+   "text:Updated: December 01, 2026",
    "text:Updated: November 25, 2026",
    "text:Updated: November 18, 2026",
    "text:Updated: November 17, 2026",
@@ -1212,7 +1214,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 86,
+  "fails": 87,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1226,7 +1228,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 86,
+  "fails": 87,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1431,6 +1433,7 @@
  },
  "dallasfed_data_surveys": {
   "seen": [
+   "https://www.dallasfed.org/research/surveys/tssos/2026/2611",
    "https://www.dallasfed.org/research/surveys/tmos/2026/2611",
    "https://www.dallasfed.org/research/surveys/tbos/2026/2611q",
    "https://www.dallasfed.org/research/pce|Fri, 27 Nov 2026 08:44:00 CST",
@@ -1726,6 +1729,7 @@
  },
  "fedboard_data_chargeoff": {
   "seen": [
+   "text:Last update: December 1, 2026",
    "text:Last update: August 25, 2026"
   ],
   "fails": 0
@@ -2093,6 +2097,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/working-paper-1402-global-long-run-quarterly-gdp-database-sources-construction-and-validation",
    "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
    "https://www.bis.org/publications/various-technical-amendments",
    "https://www.bis.org/publications/risk-weight-inter-american-investment-corporation",
