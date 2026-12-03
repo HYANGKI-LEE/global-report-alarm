@@ -190,6 +190,7 @@
  },
  "nyfed_data_lmt": {
   "seen": [
+   "sha256:6efae1b256dcd11780d3",
    "sha256:a1b534ae10a181c2309f",
    "sha256:f82b5ec634bd8d34b1f6"
   ],
@@ -272,6 +273,7 @@
  },
  "fed_philadelphia_research": {
   "seen": [
+   "{39D1E28C-5176-4D8E-BD32-987EA355FEAA}",
    "{5327E245-D733-4E62-9A85-43180E124EDA}",
    "{580DE26D-E6E7-4D41-A447-F8481BF9B89D}",
    "{BC68B320-2D65-41B6-96FD-34258ACD265E}",
@@ -1073,6 +1075,7 @@
  },
  "chicagofed_data_nfci": {
   "seen": [
+   "sha256:5734857cda238cd060e2",
    "sha256:d2fe3ae62b1f84c964c6",
    "sha256:1e38123d2f26294f26d9",
    "sha256:f140c4f2300f0dc7eda8",
@@ -1214,7 +1217,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 87,
+  "fails": 88,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1228,7 +1231,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 87,
+  "fails": 88,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1467,6 +1470,12 @@
  },
  "fed_sanfrancisco_pubs": {
   "seen": [
+   "456978",
+   "456952",
+   "456945",
+   "456921",
+   "451589",
+   "451585",
    "457184",
    "457066",
    "456937",
@@ -2097,6 +2106,8 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
+   "https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet",
    "https://www.bis.org/publications/working-paper-1402-global-long-run-quarterly-gdp-database-sources-construction-and-validation",
    "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
    "https://www.bis.org/publications/various-technical-amendments",
