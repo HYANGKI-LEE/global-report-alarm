@@ -1224,7 +1224,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 93,
+  "fails": 94,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1238,7 +1238,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 93,
+  "fails": 94,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1897,7 +1897,8 @@
    "https://www.kansascityfed.org/oklahomacity/oklahoma-economist/oil-downturn-okc-economy-2015-06-12/",
    "https://www.kansascityfed.org/oklahomacity/oklahoma-economist/oke-03-11-15/"
   ],
-  "fails": 0
+  "fails": 1,
+  "last_error": "일치하는 링크 0건 (페이지 구조 변경?)"
  },
  "fed_kansascity_rockymtn": {
   "seen": [
@@ -1948,7 +1949,8 @@
    "https://www.kansascityfed.org/denver/rocky-mountain-economist/boom-bust-and-recovery-mountain-states-housing-markets/",
    "https://www.kansascityfed.org/denver/rocky-mountain-economist/the-boom-bust-and-recovery-in-the-mountain-states-housing-markets/"
   ],
-  "fails": 0
+  "fails": 1,
+  "last_error": "일치하는 링크 0건 (페이지 구조 변경?)"
  },
  "fed_kansascity_charting": {
   "seen": [
