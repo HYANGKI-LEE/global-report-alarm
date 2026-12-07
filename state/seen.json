@@ -1224,7 +1224,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 97,
+  "fails": 98,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1238,7 +1238,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 97,
+  "fails": 98,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -2206,6 +2206,7 @@
  },
  "private_junkbondinvestor": {
   "seen": [
+   "https://www.junkbondinvestor.com/p/credit-weekly-open-for-the-right",
    "https://www.junkbondinvestor.com/p/special-situation-fermi-frmi-distressed",
    "https://www.junkbondinvestor.com/p/credit-weekly-record-ai-cds-read",
    "https://www.junkbondinvestor.com/p/where-the-ai-credit-crunch-shows",
