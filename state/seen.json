@@ -1224,7 +1224,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 98,
+  "fails": 99,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1238,7 +1238,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 98,
+  "fails": 99,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -2117,6 +2117,11 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/qr-202612",
+   "https://www.bis.org/publications/qr-202612/central-banks-buyers-last-resort",
+   "https://www.bis.org/publications/qr-202612/foreign-participation-renminbi-bond-market",
+   "https://www.bis.org/publications/qr-202612/households-views-digital-innovation",
+   "https://www.bis.org/publications/qr-202612/remittances-macroeconomic-stabilisers",
    "https://www.bis.org/publications/working-paper-1404-term-structure-dollar-funding",
    "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
    "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
