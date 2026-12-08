@@ -176,6 +176,7 @@
  },
  "nyfed_data_sce": {
   "seen": [
+   "sha256:d9ffce75c3d7e5bd8b1b",
    "sha256:7dddb0eb6d17cd77070c",
    "sha256:6512ecdeea161d2d96cc"
   ],
@@ -228,6 +229,7 @@
  },
  "nyfed_data_yieldcurve": {
   "seen": [
+   "sha256:518e54973273bf67ca4e",
    "sha256:2fe39a1698a8c58e4918",
    "sha256:e284d69260beb69f6a50"
   ],
@@ -1091,6 +1093,7 @@
  },
  "chicagofed_data_carts": {
   "seen": [
+   "sha256:782a793fdb08498d04c5",
    "sha256:36785d9235820ec3f677",
    "sha256:a83d76bc4fb1bb20ba1c",
    "sha256:0449144cf0da07f1f146"
@@ -1224,7 +1227,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 99,
+  "fails": 100,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1238,7 +1241,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 99,
+  "fails": 100,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1699,6 +1702,7 @@
  },
  "fedboard_data_h10": {
   "seen": [
+   "text:Last Update: December 07, 2026",
    "text:Last Update: November 30, 2026",
    "text:Last Update: November 23, 2026",
    "text:Last Update: November 16, 2026",
@@ -1726,6 +1730,7 @@
  },
  "fedboard_data_g19": {
   "seen": [
+   "text:Last Update: December 07, 2026",
    "text:Last Update: November 06, 2026",
    "text:Last Update: October 07, 2026"
   ],
@@ -2076,12 +2081,14 @@
  },
  "kansascityfed_data_econcond": {
   "seen": [
+   "https://www.kansascityfed.org/documents/8551/December_Economic_Outlook_External.pdf",
    "https://www.kansascityfed.org/documents/8551/September_Economic_Conditions_External.pdf"
   ],
   "fails": 0
  },
  "kansascityfed_data_lmci": {
   "seen": [
+   "https://www.kansascityfed.org/documents/20953/lmcicharts-120726.xlsx",
    "https://www.kansascityfed.org/documents/20456/lmcicharts-111026.xlsx",
    "https://www.kansascityfed.org/documents/19597/lmcicharts-100626.xlsx"
   ],
@@ -2089,6 +2096,7 @@
  },
  "kansascityfed_data_divlmci": {
   "seen": [
+   "https://www.kansascityfed.org/documents/20951/DIV-LMCI_Dec2026.xlsx",
    "https://www.kansascityfed.org/documents/18773/DIV-LMCI_Sept2026.xlsx"
   ],
   "fails": 0
