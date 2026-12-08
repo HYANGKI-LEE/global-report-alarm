@@ -1227,7 +1227,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 100,
+  "fails": 101,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1241,7 +1241,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 100,
+  "fails": 101,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -2125,6 +2125,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/202611-consultation-liquidity-targeted-review-principles-sound-liquidity-risk-management-and-supervision",
    "https://www.bis.org/publications/qr-202612",
    "https://www.bis.org/publications/qr-202612/central-banks-buyers-last-resort",
    "https://www.bis.org/publications/qr-202612/foreign-participation-renminbi-bond-market",
