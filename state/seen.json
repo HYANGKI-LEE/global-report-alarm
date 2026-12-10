@@ -276,6 +276,7 @@
  },
  "fed_philadelphia_research": {
   "seen": [
+   "{E4B17E62-6651-4196-AF60-5606CA4D9D8E}",
    "{39D1E28C-5176-4D8E-BD32-987EA355FEAA}",
    "{5327E245-D733-4E62-9A85-43180E124EDA}",
    "{580DE26D-E6E7-4D41-A447-F8481BF9B89D}",
@@ -833,6 +834,7 @@
  },
  "atlantafed_data_gdpnow": {
   "seen": [
+   "text:Updated: December 09, 2026",
    "text:Updated: December 08, 2026",
    "text:Updated: December 01, 2026",
    "text:Updated: November 25, 2026",
@@ -851,6 +853,7 @@
  },
  "atlantafed_data_taylor": {
   "seen": [
+   "text:Updated: December 09, 2026",
    "text:Updated: November 25, 2026",
    "text:Updated: November 10, 2026",
    "text:Updated: October 29, 2026",
@@ -1081,6 +1084,7 @@
  },
  "chicagofed_data_nfci": {
   "seen": [
+   "sha256:c48a00af7f71c80e1aac",
    "sha256:5734857cda238cd060e2",
    "sha256:d2fe3ae62b1f84c964c6",
    "sha256:1e38123d2f26294f26d9",
@@ -1200,6 +1204,7 @@
  },
  "fed_minneapolis_research": {
   "seen": [
+   "https://www.minneapolisfed.org/article/2026/more-productive-workers-bigger-markdowns-a-new-framework-for-labor-supply-elasticity",
    "https://www.minneapolisfed.org/research/working-papers/fiscal-and-monetary-unions",
    "https://www.minneapolisfed.org/research/working-papers/how-small-is-small-nonlinearities-in-heterogeneous-agent-models",
    "https://www.minneapolisfed.org/article/2026/welfare-gains-from-top-firms-productivity-substantially-reduced-by-their-increased-market-power",
@@ -1228,7 +1233,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 103,
+  "fails": 104,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1242,7 +1247,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 103,
+  "fails": 104,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1330,6 +1335,7 @@
  },
  "dallasfed_data_updates": {
   "seen": [
+   "https://www.dallasfed.org/research/indicators/tei/2026/tei2610",
    "https://www.dallasfed.org/research/wei|Thu, 03 Dec 2026 10:30:00 CST",
    "https://www.dallasfed.org/research/wei|Thu, 26 Nov 2026 10:30:00 CST",
    "https://www.dallasfed.org/research/forecast/2026/emp261120",
