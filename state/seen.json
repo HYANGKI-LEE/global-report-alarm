@@ -365,6 +365,7 @@
  },
  "clevelandfed_data_median_cpi": {
   "seen": [
+   "text:Last updated December 10, 2026",
    "text:Last updated November 10, 2026",
    "text:Last updated October 14, 2026"
   ],
@@ -380,6 +381,7 @@
  },
  "clevelandfed_data_inflexp": {
   "seen": [
+   "text:Last updated December 10, 2026",
    "text:Last updated November 10, 2026",
    "text:Last updated October 14, 2026"
   ],
@@ -638,6 +640,7 @@
  },
  "richmondfed_data_sos": {
   "seen": [
+   "text:Last updated on December 10, 2026",
    "text:Last updated on December 3, 2026",
    "text:Last updated on November 25, 2026",
    "text:Last updated on November 19, 2026",
@@ -657,6 +660,7 @@
  },
  "richmondfed_data_nei": {
   "seen": [
+   "text:Last updated on December 10, 2026",
    "text:Last updated on November 19, 2026",
    "text:Last updated on October 8, 2026"
   ],
@@ -672,6 +676,7 @@
  },
  "richmondfed_data_pci": {
   "seen": [
+   "sha256:8e6db0eec1b04d2f0715",
    "sha256:01781a4ac332736bfa00",
    "sha256:9adf1f2e136ce897f495"
   ],
@@ -853,6 +858,7 @@
  },
  "atlantafed_data_taylor": {
   "seen": [
+   "text:Updated: December 10, 2026",
    "text:Updated: December 09, 2026",
    "text:Updated: November 25, 2026",
    "text:Updated: November 10, 2026",
@@ -863,6 +869,7 @@
  },
  "atlantafed_data_wgt": {
   "seen": [
+   "text:Updated: December 10, 2026",
    "text:Updated: October 08, 2026"
   ],
   "fails": 0
@@ -886,6 +893,7 @@
  },
  "atlantafed_data_sticky": {
   "seen": [
+   "text:Updated: December 10, 2026",
    "text:Updated: November 10, 2026",
    "text:Updated: October 14, 2026"
   ],
@@ -921,6 +929,7 @@
  },
  "atlantafed_data_hoam": {
   "seen": [
+   "head:Thu, 10 Dec 2026 16:21:48 GMT",
    "head:Fri, 16 Oct 2026 17:46:57 GMT"
   ],
   "fails": 0
@@ -1233,7 +1242,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 104,
+  "fails": 105,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1247,7 +1256,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 104,
+  "fails": 105,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1335,6 +1344,7 @@
  },
  "dallasfed_data_updates": {
   "seen": [
+   "https://www.dallasfed.org/research/wei|Thu, 10 Dec 2026 10:30:00 CST",
    "https://www.dallasfed.org/research/indicators/tei/2026/tei2610",
    "https://www.dallasfed.org/research/wei|Thu, 03 Dec 2026 10:30:00 CST",
    "https://www.dallasfed.org/research/wei|Thu, 26 Nov 2026 10:30:00 CST",
@@ -1753,6 +1763,7 @@
  },
  "fedboard_data_z1": {
   "seen": [
+   "text:Last Update: December 10, 2026",
    "text:Last Update: November 30, 2026",
    "text:Last Update: September 11, 2026"
   ],
@@ -1909,7 +1920,8 @@
    "https://www.kansascityfed.org/oklahomacity/oklahoma-economist/oil-downturn-okc-economy-2015-06-12/",
    "https://www.kansascityfed.org/oklahomacity/oklahoma-economist/oke-03-11-15/"
   ],
-  "fails": 0
+  "fails": 1,
+  "last_error": "일치하는 링크 0건 (페이지 구조 변경?)"
  },
  "fed_kansascity_rockymtn": {
   "seen": [
@@ -2228,6 +2240,7 @@
  },
  "private_junkbondinvestor": {
   "seen": [
+   "https://www.junkbondinvestor.com/p/uniti-group-unit-last-fiber-standing",
    "https://www.junkbondinvestor.com/p/credit-weekly-open-for-the-right",
    "https://www.junkbondinvestor.com/p/special-situation-fermi-frmi-distressed",
    "https://www.junkbondinvestor.com/p/credit-weekly-record-ai-cds-read",
