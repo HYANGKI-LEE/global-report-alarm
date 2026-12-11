@@ -884,6 +884,7 @@
  },
  "atlantafed_data_uid": {
   "seen": [
+   "text:Updated: December 10, 2026",
    "text:Updated: November 25, 2026",
    "text:Updated: November 10, 2026",
    "text:Updated: October 29, 2026",
@@ -1129,6 +1130,7 @@
  },
  "nyfed_data_primarydealer": {
   "seen": [
+   "text:2026-12-02",
    "text:2026-11-25",
    "text:2026-11-18",
    "text:2026-11-11",
@@ -1142,6 +1144,7 @@
  },
  "nyfed_data_soma": {
   "seen": [
+   "text:2026-12-09",
    "text:2026-12-02",
    "text:2026-11-25",
    "text:2026-11-18",
@@ -1242,7 +1245,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 105,
+  "fails": 106,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1256,7 +1259,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 105,
+  "fails": 106,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1563,6 +1566,10 @@
  },
  "sanfranciscofed_data": {
   "seen": [
+   "62810|2026-12-10T11:38:11",
+   "225634|2026-12-10T11:34:59",
+   "62801|2026-12-10T11:32:29",
+   "133706|2026-12-10T11:30:23",
    "440855|2026-11-25T15:15:13",
    "62801|2026-11-23T13:52:08",
    "440855|2026-11-23T13:37:44",
@@ -1693,6 +1700,7 @@
  },
  "fedboard_data_h41": {
   "seen": [
+   "text:Last Update: December 10, 2026",
    "text:Last Update: December 03, 2026",
    "text:Last Update: November 27, 2026",
    "text:Last Update: November 19, 2026",
@@ -1920,8 +1928,7 @@
    "https://www.kansascityfed.org/oklahomacity/oklahoma-economist/oil-downturn-okc-economy-2015-06-12/",
    "https://www.kansascityfed.org/oklahomacity/oklahoma-economist/oke-03-11-15/"
   ],
-  "fails": 1,
-  "last_error": "일치하는 링크 0건 (페이지 구조 변경?)"
+  "fails": 0
  },
  "fed_kansascity_rockymtn": {
   "seen": [
@@ -2144,6 +2151,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/ifc-working-paper-25-distributional-credit-channel-monetary-policy-microevidence-consumer-loans-peru",
    "https://www.bis.org/publications/statement-account-30-november-2026",
    "https://www.bis.org/publications/202611-consultation-liquidity-targeted-review-principles-sound-liquidity-risk-management-and-supervision",
    "https://www.bis.org/publications/qr-202612",
