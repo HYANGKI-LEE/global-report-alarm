@@ -34,6 +34,7 @@
  },
  "fed_boston_research": {
   "seen": [
+   "c3ece1c3-4502-459f-8d74-99b06459c20a",
    "0566bbd4-86b8-4eb4-9b72-b240c1a8ab80",
    "83298fbd-78f9-4e57-9d9f-2041a4b31e39",
    "028bc363-f739-4e08-a037-22e7dbc680ee",
@@ -93,6 +94,8 @@
  },
  "fed_newyork_research": {
   "seen": [
+   "https://www.newyorkfed.org/research/staff_reports/sr1217",
+   "https://www.newyorkfed.org/research/staff_reports/sr1216",
    "https://www.newyorkfed.org/research/staff_reports/sr1215",
    "https://www.newyorkfed.org/research/staff_reports/sr1214",
    "https://www.newyorkfed.org/research/staff_reports/sr1213",
@@ -145,6 +148,7 @@
  },
  "nyfed_data_earlybench": {
   "seen": [
+   "sha256:3d8ef1e6d6405c9a7731",
    "sha256:1a57d64f85f4065a6163",
    "sha256:e55ae94a4fe8958945e2",
    "sha256:8271150453f3397836af"
@@ -153,6 +157,7 @@
  },
  "nyfed_data_regemp": {
   "seen": [
+   "sha256:3d8ef1e6d6405c9a7731",
    "sha256:1a57d64f85f4065a6163",
    "sha256:e55ae94a4fe8958945e2",
    "sha256:8271150453f3397836af"
@@ -161,6 +166,7 @@
  },
  "nyfed_data_homeprice": {
   "seen": [
+   "sha256:84bae5b505e59c8676db",
    "sha256:552e516a1a78737d2c31",
    "sha256:374275ede1ff89ed43ec",
    "sha256:0053288218c0d3c6bc7c"
@@ -200,6 +206,7 @@
  },
  "nyfed_data_rstar": {
   "seen": [
+   "sha256:10bbbcfd2d2462e65bb9",
    "sha256:120f1587a5501d9623f0"
   ],
   "fails": 0
@@ -215,6 +222,7 @@
  },
  "nyfed_data_dsge": {
   "seen": [
+   "sha256:61f3b585a7c52d8042ac",
    "sha256:269e5c78064bb2b6aab4"
   ],
   "fails": 0
@@ -418,6 +426,7 @@
  },
  "fed_richmond_research": {
   "seen": [
+   "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-40",
    "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-39",
    "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_interview",
    "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-38",
@@ -1117,6 +1126,7 @@
  },
  "nyfed_data_nowcast": {
   "seen": [
+   "sha256:46092532354f59b0a4a8",
    "sha256:b940790d97649f5bb0bf",
    "sha256:c06c19c26b07a7cf58b7",
    "sha256:430a5e16bffd2ed3f3e9",
@@ -1158,6 +1168,7 @@
  },
  "clevelandfed_data_crediteasing": {
   "seen": [
+   "sha256:3eff7fbda48a976cdb42",
    "sha256:81e63c37e0bd88f6b081",
    "sha256:1105d154e618b1379433",
    "sha256:e9b69f8c9e58b09882f5",
@@ -1245,7 +1256,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 106,
+  "fails": 107,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1259,7 +1270,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 106,
+  "fails": 107,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1280,6 +1291,8 @@
  },
  "fed_dallas_pubs": {
   "seen": [
+   "https://www.dallasfed.org/research/swe/2026/swe2622",
+   "https://www.dallasfed.org/research/papers/2026/wp2643",
    "https://www.dallasfed.org/research/papers/2026/wp2642",
    "https://www.dallasfed.org/research/economics/2026/1124",
    "https://www.dallasfed.org/research/papers/2026/wp2641",
@@ -1501,6 +1514,9 @@
  },
  "fed_sanfrancisco_pubs": {
   "seen": [
+   "467919",
+   "467821",
+   "467807",
    "456978",
    "456952",
    "456945",
@@ -1640,6 +1656,7 @@
  },
  "fed_board_wp": {
   "seen": [
+   "https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm",
    "https://www.federalreserve.gov/econres/feds/collateral-mobility-and-the-lender-of-last-resort.htm",
    "https://www.federalreserve.gov/econres/feds/the-welfare-effects-of-bank-liquidity-and-capital-requirements.htm",
    "https://www.federalreserve.gov/econres/feds/wheres-the-bank-banking-access-in-the-era-of-branch-consolidation.htm",
@@ -1670,6 +1687,9 @@
  },
  "fed_board_fedsnotes": {
   "seen": [
+   "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html",
+   "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
+   "https://www.federalreserve.gov/econres/notes/feds-notes/residual-seasonality-in-core-consumer-price-inflation-an-update-20261211.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/why-has-global-trade-remained-resilient-despite-high-trade-policy-uncertainty-20261124.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html",
@@ -1714,6 +1734,7 @@
  },
  "fedboard_data_h8": {
   "seen": [
+   "text:Last Update: December 11, 2026",
    "text:Last Update: December 04, 2026",
    "text:Last Update: November 27, 2026",
    "text:Last Update: November 20, 2026",
@@ -2151,6 +2172,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
    "https://www.bis.org/publications/ifc-working-paper-25-distributional-credit-channel-monetary-policy-microevidence-consumer-loans-peru",
    "https://www.bis.org/publications/statement-account-30-november-2026",
    "https://www.bis.org/publications/202611-consultation-liquidity-targeted-review-principles-sound-liquidity-risk-management-and-supervision",
