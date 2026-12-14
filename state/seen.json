@@ -1256,7 +1256,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 110,
+  "fails": 111,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1270,7 +1270,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 110,
+  "fails": 111,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -2172,6 +2172,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/working-paper-1406-when-tariff-announcement-is-not-trade-shock-evidence-fx-trading-around-the-liberation-day",
    "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
    "https://www.bis.org/publications/ifc-working-paper-25-distributional-credit-channel-monetary-policy-microevidence-consumer-loans-peru",
    "https://www.bis.org/publications/statement-account-30-november-2026",
