@@ -331,6 +331,7 @@
  },
  "fed_cleveland_ec": {
   "seen": [
+   "https://www.clevelandfed.org/publications/economic-commentary/ec-202629-healthcare-employment-growth-a-tale-of-long-run-trends",
    "https://www.clevelandfed.org/publications/economic-commentary/ec-202628-where-did-the-ohio-public-school-students-go",
    "https://www.clevelandfed.org/publications/economic-commentary/ec-202627-school-quality-and-housing-affordability-in-the-best-performing-school-districts",
    "https://www.clevelandfed.org/publications/economic-commentary/ec-202626-job-finding-and-unemployment-in-the-age-of-ai",
@@ -757,6 +758,7 @@
  },
  "fed_atlanta_partners": {
   "seen": [
+   "https://www.atlantafed.org/research-and-data/publications/partners-update/2026/12/14/nashvilles-rental-affordability-mismatch-who-gets-priced-out",
    "https://www.atlantafed.org/research-and-data/publications/partners-update/2026/11/12/new-atlanta-fed-community-advisory-council-informing-economic-policy",
    "https://www.atlantafed.org/research-and-data/publications/partners-update/2026/11/02/two-innovative-models-expanding-affordable-housing-in-the-southeast",
    "https://www.atlantafed.org/research-and-data/publications/partners-update/2026/10/14/how-many-households-in-the-southeast-are-low-to-moderate-income",
@@ -988,6 +990,8 @@
  },
  "fed_chicago_letter": {
   "seen": [
+   "95f31683-9cf3-436d-87bb-688a573379a6",
+   "6a036492-7d1b-4beb-9671-6b1067cb3806",
    "add23c9c-6ebd-4db4-aafc-65d022a07f12",
    "600ca943-491e-4ac6-a1c5-dbb05dee3792",
    "b525fe47-8755-4c97-9db4-dff60652c758",
@@ -1256,7 +1260,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 111,
+  "fails": 112,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1270,7 +1274,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 111,
+  "fails": 112,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1291,6 +1295,7 @@
  },
  "fed_dallas_pubs": {
   "seen": [
+   "https://www.dallasfed.org/research/papers/2026/wp2644",
    "https://www.dallasfed.org/research/swe/2026/swe2622",
    "https://www.dallasfed.org/research/papers/2026/wp2643",
    "https://www.dallasfed.org/research/papers/2026/wp2642",
@@ -1514,6 +1519,7 @@
  },
  "fed_sanfrancisco_pubs": {
   "seen": [
+   "467827",
    "467919",
    "467821",
    "467807",
@@ -1582,6 +1588,7 @@
  },
  "sanfranciscofed_data": {
   "seen": [
+   "473267|2026-12-14T17:02:38",
    "62810|2026-12-10T11:38:11",
    "225634|2026-12-10T11:34:59",
    "62801|2026-12-10T11:32:29",
@@ -1656,6 +1663,8 @@
  },
  "fed_board_wp": {
   "seen": [
+   "https://www.federalreserve.gov/econres/feds/the-iron-rations-of-the-banking-system-liquid-asset-requirements-buffers-and-usability.htm",
+   "https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm",
    "https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm",
    "https://www.federalreserve.gov/econres/feds/collateral-mobility-and-the-lender-of-last-resort.htm",
    "https://www.federalreserve.gov/econres/feds/the-welfare-effects-of-bank-liquidity-and-capital-requirements.htm",
@@ -1748,6 +1757,7 @@
  },
  "fedboard_data_h10": {
   "seen": [
+   "text:Last Update: December 14, 2026",
    "text:Last Update: December 07, 2026",
    "text:Last Update: November 30, 2026",
    "text:Last Update: November 23, 2026",
@@ -2172,6 +2182,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/202612-implementation-reports-regulatory-consistency-assessment-programme-rcap--assessment-basel-iii-credit",
    "https://www.bis.org/publications/working-paper-1406-when-tariff-announcement-is-not-trade-shock-evidence-fx-trading-around-the-liberation-day",
    "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
    "https://www.bis.org/publications/ifc-working-paper-25-distributional-credit-channel-monetary-policy-microevidence-consumer-loans-peru",
