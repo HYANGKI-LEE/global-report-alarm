@@ -121,6 +121,7 @@
  },
  "nyfed_data_empire": {
   "seen": [
+   "sha256:e4e2c3ea7a9b18597104",
    "sha256:6645192c2772e0b3274b",
    "sha256:33c525e5bd0a5179fa8c"
   ],
@@ -284,6 +285,7 @@
  },
  "fed_philadelphia_research": {
   "seen": [
+   "{B21EC042-F77B-446F-9B2C-5D2E2D1F83F0}",
    "{E4B17E62-6651-4196-AF60-5606CA4D9D8E}",
    "{39D1E28C-5176-4D8E-BD32-987EA355FEAA}",
    "{5327E245-D733-4E62-9A85-43180E124EDA}",
@@ -427,6 +429,11 @@
  },
  "fed_richmond_research": {
   "seen": [
+   "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_business_insights",
+   "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_presidents_message",
+   "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_federal_reserve",
+   "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_district_digest",
+   "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_feature2",
    "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-40",
    "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-39",
    "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_interview",
@@ -542,6 +549,7 @@
  },
  "fed_richmond_national_economy": {
   "seen": [
+   "https://www.richmondfed.org/research/national_economy/macro_minute/2026/did_hiring_turn_anatomy_of_a_jump",
    "https://www.richmondfed.org/research/national_economy/macro_minute/2026/wages_are_cooling_while_supercore_inflation_isnt",
    "https://www.richmondfed.org/research/national_economy/macro_minute/2026/cap_gown_waiting_around_recent_college_grads_job-hunting_longer",
    "https://www.richmondfed.org/research/national_economy/macro_minute/2026/home_sales_outlook_falls_still-high_prices_could_support_spending",
@@ -694,6 +702,7 @@
  },
  "fed_atlanta_wp": {
   "seen": [
+   "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/12/15/20-tracing-banks-credit-allocation-to-their-profits",
    "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/11/03/19-more-than-money-job-quality-employment-and-occupational-change-through-the-pandemic",
    "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/11/02/18-free-school-meals-credit-access-and-household-debt",
    "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/10/15/17-wisdom-of-the-crowd-firm-expectations-disagreement-and-real-gdp-forecast-accuracy",
@@ -712,6 +721,7 @@
  },
  "fed_atlanta_phpapers": {
   "seen": [
+   "https://www.atlantafed.org/research-and-data/publications/policy-hub-papers/2026/12/15/10-breadth-of-core-inflation-and-the-pace-of-disinflation",
    "https://www.atlantafed.org/research-and-data/publications/policy-hub-papers/2025/08/21/04-will-tariffs-touch-off-inflationary-impulse-business-execs-think-so",
    "https://www.atlantafed.org/research-and-data/publications/policy-hub-papers/2026/10/14/09-measuring-maritime-disruptions-route-based-index-of-us-import-exposure",
    "https://www.atlantafed.org/research-and-data/publications/policy-hub-papers/2026/09/30/08-declining-birth-rates-in-us-its-not-only-about-preferences",
@@ -1121,6 +1131,7 @@
  },
  "chicagofed_data_carts": {
   "seen": [
+   "sha256:1b0de0f32425d0029176",
    "sha256:782a793fdb08498d04c5",
    "sha256:36785d9235820ec3f677",
    "sha256:a83d76bc4fb1bb20ba1c",
@@ -1231,6 +1242,7 @@
  },
  "fed_minneapolis_research": {
   "seen": [
+   "https://www.minneapolisfed.org/research/cicd-working-paper-series/credit-access-in-native-american-communities",
    "https://www.minneapolisfed.org/article/2026/more-productive-workers-bigger-markdowns-a-new-framework-for-labor-supply-elasticity",
    "https://www.minneapolisfed.org/research/working-papers/fiscal-and-monetary-unions",
    "https://www.minneapolisfed.org/research/working-papers/how-small-is-small-nonlinearities-in-heterogeneous-agent-models",
@@ -1260,7 +1272,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 112,
+  "fails": 113,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1274,7 +1286,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 112,
+  "fails": 113,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1295,6 +1307,7 @@
  },
  "fed_dallas_pubs": {
   "seen": [
+   "https://www.dallasfed.org/research/economics/2026/1215",
    "https://www.dallasfed.org/research/papers/2026/wp2644",
    "https://www.dallasfed.org/research/swe/2026/swe2622",
    "https://www.dallasfed.org/research/papers/2026/wp2643",
@@ -1519,6 +1532,9 @@
  },
  "fed_sanfrancisco_pubs": {
   "seen": [
+   "473250",
+   "473248",
+   "473246",
    "467827",
    "467919",
    "467821",
@@ -1696,6 +1712,7 @@
  },
  "fed_board_fedsnotes": {
   "seen": [
+   "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/residual-seasonality-in-core-consumer-price-inflation-an-update-20261211.html",
@@ -2182,6 +2199,8 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world",
+   "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets",
    "https://www.bis.org/publications/202612-implementation-reports-regulatory-consistency-assessment-programme-rcap--assessment-basel-iii-credit",
    "https://www.bis.org/publications/working-paper-1406-when-tariff-announcement-is-not-trade-shock-evidence-fx-trading-around-the-liberation-day",
    "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
