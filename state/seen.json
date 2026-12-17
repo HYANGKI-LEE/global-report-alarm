@@ -752,6 +752,7 @@
  },
  "fed_atlanta_macroblog": {
   "seen": [
+   "https://www.atlantafed.org/research-and-data/publications/policy-hub-macroblog/2026/12/17/what-do-cfos-expect-for-prices-during-2027",
    "https://www.atlantafed.org/research-and-data/publications/policy-hub-macroblog/2026/12/16/does-regulation-encourage-bank-lending-to-private-credit",
    "https://www.atlantafed.org/research-and-data/publications/policy-hub-macroblog/2026/11/02/introducing-survey-practitioners-corner",
    "https://www.atlantafed.org/research-and-data/publications/policy-hub-macroblog/2026/11/pending/introducing-survey-practitioners-corner",
@@ -1017,6 +1018,7 @@
  },
  "fed_chicago_letter": {
   "seen": [
+   "44455c0c-78f8-4af3-bd93-8cdbd1d53184",
    "95f31683-9cf3-436d-87bb-688a573379a6",
    "6a036492-7d1b-4beb-9671-6b1067cb3806",
    "add23c9c-6ebd-4db4-aafc-65d022a07f12",
@@ -1291,7 +1293,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 117,
+  "fails": 118,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1305,7 +1307,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 117,
+  "fails": 118,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1397,6 +1399,8 @@
  },
  "dallasfed_data_updates": {
   "seen": [
+   "https://www.dallasfed.org/research/wei|Thu, 17 Dec 2026 10:30:00 CST",
+   "https://www.dallasfed.org/research/update/mex/2026/2608",
    "https://www.dallasfed.org/research/wei|Thu, 10 Dec 2026 10:30:00 CST",
    "https://www.dallasfed.org/research/indicators/tei/2026/tei2610",
    "https://www.dallasfed.org/research/wei|Thu, 03 Dec 2026 10:30:00 CST",
@@ -1700,6 +1704,7 @@
  },
  "fed_board_wp": {
   "seen": [
+   "https://www.federalreserve.gov/econres/feds/the-main-monetary-policy-shock.htm",
    "https://www.federalreserve.gov/econres/feds/emergency-lending-and-moral-hazard.htm",
    "https://www.federalreserve.gov/econres/feds/the-iron-rations-of-the-banking-system-liquid-asset-requirements-buffers-and-usability.htm",
    "https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm",
@@ -1834,6 +1839,7 @@
  },
  "fedboard_data_g20": {
   "seen": [
+   "text:Last Update: December 17, 2026",
    "text:Last Update: November 16, 2026",
    "text:Last Update: October 30, 2026",
    "text:Last Update: September 24, 2026"
@@ -1864,6 +1870,7 @@
  },
  "fedboard_data_scoos": {
   "seen": [
+   "text:Last Update: December 17, 2026",
    "text:Last Update: November 12, 2026",
    "text:Last Update: September 24, 2026"
   ],
@@ -1909,6 +1916,7 @@
  },
  "fed_kansascity_review": {
   "seen": [
+   "https://www.kansascityfed.org/research/economic-review/diverging-safe-havens-what-gold-dollar-divergence-reveals-about-risk-and-what-it-doesnt/",
    "https://www.kansascityfed.org/research/economic-review/building-credit-with-rent-data-the-potential-effects-of-rent-reporting-on-the-credit-scores-of-us-renters/",
    "https://www.kansascityfed.org/research/economic-review/determinants-of-de-novo-bank-formation/",
    "https://www.kansascityfed.org/research/economic-review/what-explains-bank-asset-growth-since-the-global-financial-crisis/",
