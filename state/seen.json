@@ -268,6 +268,7 @@
  },
  "nyfed_data_rde": {
   "seen": [
+   "sha256:2a38fc38870353c1e6e1",
    "sha256:829219525508adea8ca0",
    "sha256:64e8e5b9bd47205f21a0"
   ],
@@ -360,6 +361,7 @@
  },
  "fed_cleveland_wp": {
   "seen": [
+   "https://www.clevelandfed.org/publications/working-paper/wp-2638-fueling-inflation-risks-an-oil-shortage-scenario",
    "https://www.clevelandfed.org/publications/working-paper/wp-2637-a-certified-howard-algorithm-for-epstein-zin-preferences",
    "https://www.clevelandfed.org/publications/working-paper/wp-2636-information-effect-policy-rule-ambiguity-and-decomposition-of-monetary-policy-surprises",
    "https://www.clevelandfed.org/publications/working-paper/wp-2635-minimum-wage-business-dynamism-and-the-life-cycle-of-firms",
@@ -435,6 +437,7 @@
  },
  "fed_richmond_research": {
   "seen": [
+   "https://www.richmondfed.org/publications/research/working_papers/2026/wp_26-13",
    "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-41",
    "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_business_insights",
    "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_presidents_message",
@@ -667,6 +670,7 @@
  },
  "richmondfed_data_sos": {
   "seen": [
+   "text:Last updated on December 17, 2026",
    "text:Last updated on December 10, 2026",
    "text:Last updated on December 3, 2026",
    "text:Last updated on November 25, 2026",
@@ -711,6 +715,7 @@
  },
  "fed_atlanta_wp": {
   "seen": [
+   "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/12/17/21-immigration-labor-shortages-and-labor-market-dynamics",
    "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/12/15/20-tracing-banks-credit-allocation-to-their-profits",
    "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/11/03/19-more-than-money-job-quality-employment-and-occupational-change-through-the-pandemic",
    "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/11/02/18-free-school-meals-credit-access-and-household-debt",
@@ -870,6 +875,7 @@
  },
  "atlantafed_data_gdpnow": {
   "seen": [
+   "text:Updated: December 17, 2026",
    "text:Updated: December 16, 2026",
    "text:Updated: December 09, 2026",
    "text:Updated: December 08, 2026",
@@ -1048,6 +1054,7 @@
  },
  "fed_chicago_wp": {
   "seen": [
+   "6b62ed2e-ce48-48b1-a900-fcac5ff6ffb2",
    "dea888ac-9b87-411e-b876-80c818c19da3",
    "535b808d-85b8-4923-b6aa-e032525a97a9",
    "01af1c65-9292-41f9-a5ec-257e8e793b81",
@@ -1284,7 +1291,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 116,
+  "fails": 117,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1298,7 +1305,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 116,
+  "fails": 117,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -2114,6 +2121,7 @@
  },
  "kansascityfed_data_mfg": {
   "seen": [
+   "https://www.kansascityfed.org/surveys/manufacturing-survey/tenth-district-manufacturing-growth-accelerated-in-december-2026/",
    "https://www.kansascityfed.org/surveys/manufacturing-survey/tenth-district-manufacturing-growth-accelerated-in-november-2026/",
    "https://www.kansascityfed.org/surveys/manufacturing-survey/tenth-district-manufacturing-activity-increased-steadily-in-october-2026/",
    "https://www.kansascityfed.org/surveys/manufacturing-survey/tenth-district-manufacturing-activity-continued-to-increase-in-september-2026/",
@@ -2137,6 +2145,7 @@
  },
  "kansascityfed_data_sbls": {
   "seen": [
+   "https://www.kansascityfed.org/surveys/small-business-lending-survey/small-business-lending-q3-2026/",
    "https://www.kansascityfed.org/surveys/small-business-lending-survey/small-business-lending-q2-2026/",
    "https://www.kansascityfed.org/surveys/small-business-lending-survey/small-business-lending-survey-archive/"
   ],
@@ -2217,6 +2226,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit",
    "https://www.bis.org/publications/paper-178-africas-domestic-debt-markets-costs-maturities-and-responses-shocks",
    "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk",
    "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world",
