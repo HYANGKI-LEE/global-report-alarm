@@ -356,8 +356,7 @@
    "https://www.clevelandfed.org/publications/economic-commentary/ec-202615-earnings-gaps-in-aftermath-of-covid-19",
    "https://www.clevelandfed.org/publications/economic-commentary/ec-202614-changes-in-wage-gaps-over-forty-years-in-the-us"
   ],
-  "fails": 1,
-  "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  "fails": 0
  },
  "fed_cleveland_wp": {
   "seen": [
@@ -1285,7 +1284,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 115,
+  "fails": 116,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1299,7 +1298,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 115,
+  "fails": 116,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -2218,6 +2217,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/paper-178-africas-domestic-debt-markets-costs-maturities-and-responses-shocks",
    "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk",
    "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world",
    "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets",
