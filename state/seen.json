@@ -437,6 +437,7 @@
  },
  "fed_richmond_research": {
   "seen": [
+   "https://www.richmondfed.org/publications/research/working_papers/2026/wp_26-14",
    "https://www.richmondfed.org/publications/research/working_papers/2026/wp_26-13",
    "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-41",
    "https://www.richmondfed.org/publications/research/econ_focus/2026/q4_business_insights",
@@ -845,6 +846,7 @@
  },
  "fed_atlanta_ardc": {
   "seen": [
+   "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/atlanta-research-data-center-newsletters/2026/ardc-newsletter-vol-17-issue-4.pdf",
    "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/atlanta-research-data-center-newsletters/2026/ardc-newsletter-vol-17-issue-3.pdf",
    "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/atlanta-research-data-center-newsletters/2026/ardc-newsletter-vol-17-issue-1.pdf",
    "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/atlanta-research-data-center-newsletters/2025/ardc-newsletter-vol-16-issue-4.pdf",
@@ -1162,6 +1164,7 @@
  },
  "nyfed_data_nowcast": {
   "seen": [
+   "sha256:8269f70ef252de91c35d",
    "sha256:46092532354f59b0a4a8",
    "sha256:b940790d97649f5bb0bf",
    "sha256:c06c19c26b07a7cf58b7",
@@ -1206,6 +1209,7 @@
  },
  "clevelandfed_data_crediteasing": {
   "seen": [
+   "sha256:5f46be286b88a9a4496a",
    "sha256:3eff7fbda48a976cdb42",
    "sha256:81e63c37e0bd88f6b081",
    "sha256:1105d154e618b1379433",
@@ -1265,6 +1269,8 @@
  },
  "fed_minneapolis_research": {
   "seen": [
+   "https://www.minneapolisfed.org/research/staff-reports/pricing-inequality",
+   "https://www.minneapolisfed.org/article/2026/more-than-inflation-how-real-spending-growth-adds-to-the-affordability-squeeze",
    "https://www.minneapolisfed.org/research/quarterly-review/otc-markets-and-capital-formation",
    "https://www.minneapolisfed.org/research/quarterly-review/from-household-consequences-to-economic-outcomes-distributional-analysis-at-the-cbo",
    "https://www.minneapolisfed.org/research/cicd-working-paper-series/credit-access-in-native-american-communities",
@@ -1297,7 +1303,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 121,
+  "fails": 122,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1311,7 +1317,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 121,
+  "fails": 122,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1909,6 +1915,7 @@
  },
  "fedboard_data_lbr": {
   "seen": [
+   "sha256:ed03ce17b01264f7e877",
    "sha256:d62fc74fa5f6c276e646"
   ],
   "fails": 0
@@ -2069,6 +2076,7 @@
  },
  "fed_kansascity_charting": {
   "seen": [
+   "https://www.kansascityfed.org/documents/20971/frbkc_cohen_chart_higher-prices-holiday-spending_202612.zip",
    "https://www.kansascityfed.org/documents/20150/frbkc_Bi-Vasiljevic_chart_10yryealdecomp_data_20261016.zip",
    "https://www.kansascityfed.org/documents/20183/frbkc_cohen_chart_labor-scarcity_data_20261015.zip",
    "https://www.kansascityfed.org/documents/19630/frbkc_routh_chart_tokenized-treasuries_20261006.zip",
@@ -2146,6 +2154,7 @@
  },
  "kansascityfed_data_services": {
   "seen": [
+   "https://www.kansascityfed.org/surveys/services-survey/tenth-district-services-activity-increased-further-in-december-2026/",
    "https://www.kansascityfed.org/surveys/services-survey/growth-in-tenth-district-services-activity-cooled-in-november-2026/",
    "https://www.kansascityfed.org/surveys/services-survey/growth-in-tenth-district-services-activity-rose-moderately-in-october-2026/",
    "https://www.kansascityfed.org/surveys/services-survey/growth-in-tenth-district-services-activity-was-flat-in-september/",
@@ -2346,6 +2355,7 @@
  },
  "private_junkbondinvestor": {
   "seen": [
+   "https://www.junkbondinvestor.com/p/optimum-optu-files-for-bankruptcy",
    "https://www.junkbondinvestor.com/p/special-situation-is-the-restoration",
    "https://www.junkbondinvestor.com/p/credit-weekly-how-many-times-can",
    "https://www.junkbondinvestor.com/p/uniti-group-unit-last-fiber-standing",
