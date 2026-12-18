@@ -846,6 +846,7 @@
  },
  "fed_atlanta_ardc": {
   "seen": [
+   "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/atlanta-research-data-center-newsletters/2026/ardc-newsletter-vol-17-issue-2.pdf",
    "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/atlanta-research-data-center-newsletters/2026/ardc-newsletter-vol-17-issue-4.pdf",
    "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/atlanta-research-data-center-newsletters/2026/ardc-newsletter-vol-17-issue-3.pdf",
    "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/atlanta-research-data-center-newsletters/2026/ardc-newsletter-vol-17-issue-1.pdf",
@@ -1269,6 +1270,7 @@
  },
  "fed_minneapolis_research": {
   "seen": [
+   "https://www.minneapolisfed.org/economic-research/data-indicators/ai-trade-tracker",
    "https://www.minneapolisfed.org/research/staff-reports/pricing-inequality",
    "https://www.minneapolisfed.org/article/2026/more-than-inflation-how-real-spending-growth-adds-to-the-affordability-squeeze",
    "https://www.minneapolisfed.org/research/quarterly-review/otc-markets-and-capital-formation",
@@ -1303,11 +1305,12 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 122,
+  "fails": 123,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
   "seen": [
+   "sha256:dc2acde9a83c783eb1f0",
    "sha256:c6f9f4c906835dcf15b0",
    "sha256:b1e5d358160d1d5cb014"
   ],
@@ -1317,7 +1320,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 122,
+  "fails": 123,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1798,6 +1801,7 @@
  },
  "fedboard_data_h8": {
   "seen": [
+   "text:Last Update: December 18, 2026",
    "text:Last Update: December 11, 2026",
    "text:Last Update: December 04, 2026",
    "text:Last Update: November 27, 2026",
@@ -1940,6 +1944,7 @@
  },
  "fed_kansascity_rwp": {
   "seen": [
+   "https://www.kansascityfed.org/research/research-working-papers/aging-unionization-and-the-labor-share/",
    "https://www.kansascityfed.org/research/research-working-papers/structural-breaks-in-time-varying-parameters-of-panel-models-a-bayesian-approach/",
    "https://www.kansascityfed.org/research/research-working-papers/consumers-financial-vulnerability-and-their-buy-now-pay-later-bnpl-use-and-repayment-behaviors/",
    "https://www.kansascityfed.org/research/research-working-papers/borrow-now-complain-later-payday-lending-laws-and-spillovers-across-consumer-finance/",
