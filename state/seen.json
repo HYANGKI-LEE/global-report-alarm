@@ -1305,7 +1305,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 123,
+  "fails": 124,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1320,7 +1320,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 123,
+  "fails": 124,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1412,6 +1412,7 @@
  },
  "dallasfed_data_updates": {
   "seen": [
+   "https://www.dallasfed.org/research/forecast/2026/emp261218",
    "https://www.dallasfed.org/research/wei|Thu, 17 Dec 2026 10:30:00 CST",
    "https://www.dallasfed.org/research/update/mex/2026/2608",
    "https://www.dallasfed.org/research/wei|Thu, 10 Dec 2026 10:30:00 CST",
