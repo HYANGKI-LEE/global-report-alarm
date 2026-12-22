@@ -95,6 +95,9 @@
  },
  "fed_newyork_research": {
   "seen": [
+   "https://www.newyorkfed.org/research/staff_reports/sr1220",
+   "https://www.newyorkfed.org/research/staff_reports/sr1219",
+   "https://www.newyorkfed.org/research/staff_reports/sr1218",
    "https://www.newyorkfed.org/research/staff_reports/sr1217",
    "https://www.newyorkfed.org/research/staff_reports/sr1216",
    "https://www.newyorkfed.org/research/staff_reports/sr1215",
@@ -1111,6 +1114,7 @@
  },
  "chicagofed_data_cfnai": {
   "seen": [
+   "sha256:b9802a70374b87974263",
    "sha256:4b62d9f0c51aedc082fa",
    "sha256:70ec05bd3455f5988812",
    "sha256:13666484d3dec9dea0ee"
@@ -1305,7 +1309,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 136,
+  "fails": 137,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1320,7 +1324,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 136,
+  "fails": 137,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1341,6 +1345,8 @@
  },
  "fed_dallas_pubs": {
   "seen": [
+   "https://www.dallasfed.org/research/papers/2026/wp2646",
+   "https://www.dallasfed.org/research/papers/2026/wp2645",
    "https://www.dallasfed.org/research/economics/2026/1215",
    "https://www.dallasfed.org/research/papers/2026/wp2644",
    "https://www.dallasfed.org/research/swe/2026/swe2622",
@@ -1535,6 +1541,7 @@
  },
  "dallasfed_data_surveys": {
   "seen": [
+   "https://www.dallasfed.org/research/surveys/agsurvey/2026/ag2604",
    "https://www.dallasfed.org/research/surveys/des/2026/2604",
    "https://www.dallasfed.org/research/surveys/tssos/2026/2611",
    "https://www.dallasfed.org/research/surveys/tmos/2026/2611",
@@ -1718,6 +1725,7 @@
  },
  "fed_board_wp": {
   "seen": [
+   "https://www.federalreserve.gov/econres/ifdp/did-foreigners-pay-americas-tariffs-quantity-discounts-buyer-welfare-and-incomplete-pass-through.htm",
    "https://www.federalreserve.gov/econres/feds/the-main-monetary-policy-shock.htm",
    "https://www.federalreserve.gov/econres/feds/emergency-lending-and-moral-hazard.htm",
    "https://www.federalreserve.gov/econres/feds/the-iron-rations-of-the-banking-system-liquid-asset-requirements-buffers-and-usability.htm",
@@ -1817,6 +1825,7 @@
  },
  "fedboard_data_h10": {
   "seen": [
+   "text:Last Update: December 21, 2026",
    "text:Last Update: December 14, 2026",
    "text:Last Update: December 07, 2026",
    "text:Last Update: November 30, 2026",
@@ -2254,6 +2263,7 @@
  },
  "bis_publications": {
   "seen": [
+   "https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes",
    "https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital",
    "https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape",
    "https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit",
