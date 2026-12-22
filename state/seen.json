@@ -1310,7 +1310,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 139,
+  "fails": 140,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1325,11 +1325,12 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 139,
+  "fails": 140,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
   "seen": [
+   "https://www.kansascityfed.org/research/economic-bulletin/for-young-firms-business-credit-starts-at-home/",
    "https://www.kansascityfed.org/research/economic-bulletin/data-centers-are-likely-to-benefit-some-tenth-district-economies-but-the-path-for-construction-looks-uncertain/",
    "https://www.kansascityfed.org/research/economic-bulletin/new-trimmed-import-and-export-growth-rates-offer-a-better-perspective-on-underlying-trends/",
    "https://www.kansascityfed.org/research/economic-bulletin/downstream-bottlenecks-in-the-oil-supply-chain-are-contributing-to-historically-high-refinery-margins-and-fuel-prices/",
@@ -1346,6 +1347,7 @@
  },
  "fed_dallas_pubs": {
   "seen": [
+   "https://www.dallasfed.org/research/economics/2026/1222",
    "https://www.dallasfed.org/research/papers/2026/wp2646",
    "https://www.dallasfed.org/research/papers/2026/wp2645",
    "https://www.dallasfed.org/research/economics/2026/1215",
@@ -1578,6 +1580,7 @@
  },
  "fed_sanfrancisco_pubs": {
   "seen": [
+   "473369",
    "473250",
    "473248",
    "473246",
@@ -1726,6 +1729,8 @@
  },
  "fed_board_wp": {
   "seen": [
+   "https://www.federalreserve.gov/econres/ifdp/fiscal-inflation-in-a-currency-union.htm",
+   "https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm",
    "https://www.federalreserve.gov/econres/ifdp/did-foreigners-pay-americas-tariffs-quantity-discounts-buyer-welfare-and-incomplete-pass-through.htm",
    "https://www.federalreserve.gov/econres/feds/the-main-monetary-policy-shock.htm",
    "https://www.federalreserve.gov/econres/feds/emergency-lending-and-moral-hazard.htm",
@@ -1762,6 +1767,7 @@
  },
  "fed_board_fedsnotes": {
   "seen": [
+   "https://www.federalreserve.gov/econres/notes/feds-notes/dealers-treasury-market-activity-and-eslr-rule-modification-20261222.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
@@ -1841,6 +1847,7 @@
  },
  "fedboard_data_h6": {
   "seen": [
+   "text:Last Update: December 22, 2026",
    "text:Last Update: November 24, 2026",
    "text:Last Update: October 27, 2026",
    "text:Last Update: September 22, 2026"
