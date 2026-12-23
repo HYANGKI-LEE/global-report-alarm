@@ -117,6 +117,7 @@
  },
  "nyfed_data_cmdi": {
   "seen": [
+   "sha256:82bc300683ebbbe3d28f",
    "sha256:a1f2fd99d46e551e7751",
    "sha256:a4f3439f632425b280a5",
    "sha256:144fe650ed318269bb05"
@@ -292,6 +293,7 @@
  },
  "fed_philadelphia_research": {
   "seen": [
+   "{D3B6202E-AE70-4F11-9AE1-A881CC9F4E97}",
    "{5D9E78F6-BBD1-415C-9A05-D4CBD9F222CC}",
    "{DD7FAB66-7A5C-48C3-8BDC-5D62DEE9888B}",
    "{53B8C204-C2E5-46D1-8B84-5FC000218516}",
@@ -440,6 +442,7 @@
  },
  "fed_richmond_research": {
   "seen": [
+   "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-42",
    "https://www.richmondfed.org/publications/research/working_papers/2026/wp_26-14",
    "https://www.richmondfed.org/publications/research/working_papers/2026/wp_26-13",
    "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-41",
@@ -953,6 +956,7 @@
  },
  "atlantafed_data_bie": {
   "seen": [
+   "text:Updated: December 23, 2026",
    "text:Updated: November 18, 2026",
    "text:Updated: October 21, 2026",
    "text:Updated: September 23, 2026"
@@ -1145,6 +1149,7 @@
  },
  "chicagofed_data_nfci": {
   "seen": [
+   "sha256:82739f5a9e422328566f",
    "sha256:a3cf9d98c1a94639bb6e",
    "sha256:c48a00af7f71c80e1aac",
    "sha256:5734857cda238cd060e2",
@@ -1310,7 +1315,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 142,
+  "fails": 143,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1325,7 +1330,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 142,
+  "fails": 143,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -2102,6 +2107,7 @@
  },
  "fed_kansascity_charting": {
   "seen": [
+   "https://www.kansascityfed.org/documents/21055/frbkc_Cakir-Melek_chart_higher-home-prices_20261218.zip",
    "https://www.kansascityfed.org/documents/20971/frbkc_cohen_chart_higher-prices-holiday-spending_202612.zip",
    "https://www.kansascityfed.org/documents/20150/frbkc_Bi-Vasiljevic_chart_10yryealdecomp_data_20261016.zip",
    "https://www.kansascityfed.org/documents/20183/frbkc_cohen_chart_labor-scarcity_data_20261015.zip",
