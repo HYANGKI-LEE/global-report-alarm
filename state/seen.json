@@ -397,6 +397,7 @@
  },
  "clevelandfed_data_median_pce": {
   "seen": [
+   "text:Last updated December 23, 2026",
    "text:Last updated November 25, 2026",
    "text:Last updated October 29, 2026",
    "text:Last updated September 30, 2026"
@@ -420,6 +421,7 @@
  },
  "clevelandfed_data_yieldcurve": {
   "seen": [
+   "text:Last updated December 23, 2026",
    "text:Last updated November 25, 2026",
    "text:Last updated October 29, 2026",
    "text:Last updated September 30, 2026"
@@ -435,6 +437,7 @@
  },
  "clevelandfed_data_sorce": {
   "seen": [
+   "text:Last updated December 23, 2026",
    "text:Last updated November 12, 2026",
    "text:Last updated September 30, 2026"
   ],
@@ -706,6 +709,7 @@
  },
  "richmondfed_data_srpi": {
   "seen": [
+   "text:Last updated on December 23, 2026",
    "text:Last updated on November 27, 2026",
    "text:Last updated on October 30, 2026",
    "text:Last updated on September 30, 2026"
@@ -885,6 +889,7 @@
  },
  "atlantafed_data_gdpnow": {
   "seen": [
+   "text:Updated: December 23, 2026",
    "text:Updated: December 17, 2026",
    "text:Updated: December 16, 2026",
    "text:Updated: December 09, 2026",
@@ -906,6 +911,7 @@
  },
  "atlantafed_data_taylor": {
   "seen": [
+   "text:Updated: December 23, 2026",
    "text:Updated: December 10, 2026",
    "text:Updated: December 09, 2026",
    "text:Updated: November 25, 2026",
@@ -932,6 +938,7 @@
  },
  "atlantafed_data_uid": {
   "seen": [
+   "text:Updated: December 23, 2026",
    "text:Updated: December 10, 2026",
    "text:Updated: November 25, 2026",
    "text:Updated: November 10, 2026",
@@ -1315,7 +1322,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 143,
+  "fails": 144,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1330,7 +1337,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 143,
+  "fails": 144,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1549,6 +1556,7 @@
  },
  "dallasfed_data_surveys": {
   "seen": [
+   "https://www.dallasfed.org/research/pce|Wed, 23 Dec 2026 11:48:00 CST",
    "https://www.dallasfed.org/research/surveys/agsurvey/2026/ag2604",
    "https://www.dallasfed.org/research/surveys/des/2026/2604",
    "https://www.dallasfed.org/research/surveys/tssos/2026/2611",
@@ -1646,6 +1654,7 @@
  },
  "fed_sanfrancisco_blog": {
   "seen": [
+   "https://www.frbsf.org/?p=473325",
    "https://www.frbsf.org/?p=473312",
    "https://www.frbsf.org/?p=419437",
    "https://www.frbsf.org/?p=342230",
@@ -1775,6 +1784,7 @@
  },
  "fed_board_fedsnotes": {
   "seen": [
+   "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/dealers-treasury-market-activity-and-eslr-rule-modification-20261222.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
    "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html",
