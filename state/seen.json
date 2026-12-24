@@ -1184,6 +1184,7 @@
  },
  "nyfed_data_nowcast": {
   "seen": [
+   "sha256:8f182d900999d105dddb",
    "sha256:8269f70ef252de91c35d",
    "sha256:46092532354f59b0a4a8",
    "sha256:b940790d97649f5bb0bf",
@@ -1324,7 +1325,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 147,
+  "fails": 148,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1339,7 +1340,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 147,
+  "fails": 148,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1361,6 +1362,7 @@
  },
  "fed_dallas_pubs": {
   "seen": [
+   "https://www.dallasfed.org/research/papers/2026/wp2647",
    "https://www.dallasfed.org/research/economics/2026/1222",
    "https://www.dallasfed.org/research/papers/2026/wp2646",
    "https://www.dallasfed.org/research/papers/2026/wp2645",
@@ -1435,6 +1437,7 @@
  },
  "dallasfed_data_updates": {
   "seen": [
+   "https://www.dallasfed.org/research/wei|Thu, 24 Dec 2026 10:30:00 CST",
    "https://www.dallasfed.org/research/forecast/2026/emp261218",
    "https://www.dallasfed.org/research/wei|Thu, 17 Dec 2026 10:30:00 CST",
    "https://www.dallasfed.org/research/update/mex/2026/2608",
