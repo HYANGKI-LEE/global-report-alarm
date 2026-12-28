@@ -1327,7 +1327,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 163,
+  "fails": 164,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1342,7 +1342,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 163,
+  "fails": 164,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1563,6 +1563,8 @@
  },
  "dallasfed_data_surveys": {
   "seen": [
+   "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+   "https://www.dallasfed.org/research/surveys/tbos/2026/2612q",
    "https://www.dallasfed.org/research/pce|Wed, 23 Dec 2026 11:48:00 CST",
    "https://www.dallasfed.org/research/surveys/agsurvey/2026/ag2604",
    "https://www.dallasfed.org/research/surveys/des/2026/2604",
@@ -1753,6 +1755,7 @@
  },
  "fed_board_wp": {
   "seen": [
+   "https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm",
    "https://www.federalreserve.gov/econres/ifdp/fiscal-inflation-in-a-currency-union.htm",
    "https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm",
    "https://www.federalreserve.gov/econres/ifdp/did-foreigners-pay-americas-tariffs-quantity-discounts-buyer-welfare-and-incomplete-pass-through.htm",
@@ -2289,6 +2292,7 @@
  },
  "kansascityfed_data_rstar": {
   "seen": [
+   "sha256:a92d8192b31d13de19b7",
    "sha256:0dff6e1846b9e86f9417",
    "sha256:39f14bbbd193a5c541b9",
    "sha256:0051346721dca087d112"
