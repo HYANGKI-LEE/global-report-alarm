@@ -1075,6 +1075,7 @@
  },
  "fed_chicago_wp": {
   "seen": [
+   "4a4f9312-99cb-4ceb-b60b-3fc4f23d93c6",
    "6b62ed2e-ce48-48b1-a900-fcac5ff6ffb2",
    "dea888ac-9b87-411e-b876-80c818c19da3",
    "535b808d-85b8-4923-b6aa-e032525a97a9",
@@ -1232,6 +1233,7 @@
  },
  "clevelandfed_data_crediteasing": {
   "seen": [
+   "sha256:e5183864e372184d71d8",
    "sha256:5f46be286b88a9a4496a",
    "sha256:3eff7fbda48a976cdb42",
    "sha256:81e63c37e0bd88f6b081",
@@ -1327,7 +1329,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 164,
+  "fails": 165,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1342,7 +1344,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 164,
+  "fails": 165,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -1830,6 +1832,7 @@
  },
  "fedboard_data_h41": {
   "seen": [
+   "text:Last Update: December 28, 2026",
    "text:Last Update: December 17, 2026",
    "text:Last Update: December 10, 2026",
    "text:Last Update: December 03, 2026",
@@ -1845,6 +1848,7 @@
  },
  "fedboard_data_h8": {
   "seen": [
+   "text:Last Update: December 28, 2026",
    "text:Last Update: December 18, 2026",
    "text:Last Update: December 11, 2026",
    "text:Last Update: December 04, 2026",
@@ -1860,6 +1864,7 @@
  },
  "fedboard_data_h10": {
   "seen": [
+   "text:Last Update: December 28, 2026",
    "text:Last Update: December 21, 2026",
    "text:Last Update: December 14, 2026",
    "text:Last Update: December 07, 2026",
