@@ -974,6 +974,7 @@
  },
  "atlantafed_data_sbu": {
   "seen": [
+   "text:Updated: December 30, 2026",
    "text:Updated: November 25, 2026",
    "text:Updated: October 28, 2026",
    "text:Updated: September 30, 2026"
@@ -1159,6 +1160,7 @@
  },
  "chicagofed_data_nfci": {
   "seen": [
+   "sha256:f9afc3ab909c18862b0b",
    "sha256:82739f5a9e422328566f",
    "sha256:a3cf9d98c1a94639bb6e",
    "sha256:c48a00af7f71c80e1aac",
@@ -1329,7 +1331,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 170,
+  "fails": 171,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1344,7 +1346,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 170,
+  "fails": 171,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
@@ -2402,6 +2404,21 @@
  },
  "mail_imf": {
   "seen": [
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|Finance & Development: Central Banking, December 2026",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|How Europe Can Improve Its Innovative Capacity",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|Energy Prices, Market Fragmentation, and the Macroeconomics of Electricity Market Integration in Europe",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|Monetary Policy Challenges in Sub-Saharan Africa in a Shock-Prone World",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|Annual Report on Exchange Arrangements and Exchange Restrictions: Overview 2024",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|IMF Research Perspectives",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|How to Widen Access to Payment Systems",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|IMF Publications at ASSA 2027 Annual Meeting",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|Unmasking Control: A Guide to Beneficial Ownership Transparency",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|Countering the Financing of Terrorism: Good Practices to Enhance Effectiveness",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|World Economic Outlook: Global Economy in the Shadow of War (April 2026)",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|Regional Economic Outlook: Sub-Saharan Africa: Hard-Won Gains Under Pressure (April 2026)",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|Staff Discussion Note: Bridging Skill Gaps for the Future: New Jobs Creation in the AI Age",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|IMF Annual Report 2026: Navigating a Precarious World",
+   "<p2-r48mvvv6dbsp56-p497bgp4-a01-6m1z-00100000003ZlLdAAK@cvent-planner.com>|IMF Notes: Tokenized Finance",
    "<39OUHZX3MUU4.HGOL83EI0B3M3@169.254.32.95>",
    "<39OUHZX3MUU4.HGOL83EI0B3M3@169.254.32.95>|https://www.elibrary.imf.org/",
    "<39OUHZX3MUU4.HGOL83EI0B3M3@169.254.32.95>|https://bookstore.imf.org/",
