@@ -1187,6 +1187,7 @@
  },
  "nyfed_data_nowcast": {
   "seen": [
+   "sha256:837320c6f00736977660",
    "sha256:8f182d900999d105dddb",
    "sha256:8269f70ef252de91c35d",
    "sha256:46092532354f59b0a4a8",
@@ -1331,7 +1332,7 @@
   "seen": [
    "sha256:6535ccd97c6174a0f638"
   ],
-  "fails": 173,
+  "fails": 174,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "minneapolisfed_data_qlmonthly": {
@@ -1346,7 +1347,7 @@
   "seen": [
    "sha256:7ec1c80d710a70167e72"
   ],
-  "fails": 173,
+  "fails": 174,
   "last_error": "404 Client Error: Not Found for url: https://www.minneapolisfed.org/404"
  },
  "fed_kansascity_bulletin": {
